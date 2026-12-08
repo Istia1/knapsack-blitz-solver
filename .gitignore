@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.keypair
+*_keypair.json
+wallet.json
+*keypair*.json
+transcripts*.tar.gz
+.DS_Store
